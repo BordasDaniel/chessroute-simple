@@ -3,7 +3,7 @@ import { render, waitFor } from "@testing-library/react"
 import { MemoryRouter } from "react-router-dom"
 import axios from "axios"
 
-import { ChessListPage } from "./ChessListPage"
+import { ChessListPage } from "./pages/ChessListPage"
 
 mock.module("axios", () => ({
   default: {
